@@ -3,3 +3,5 @@
 ## what you need to run the project
 * ### laravel 6
 * ### DB_CONNECTION=mysql
+* ### xampp
+* ### git 
